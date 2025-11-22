@@ -1,0 +1,32 @@
+<!DOCTYPE html><!-- 告诉浏览器，这个文档请以HTML的方式来解析 -->
+<html lang="zh-CN">
+	<!-- HTML文件的根标签 -->
+	<head>
+		<!-- HTML的头标签，头标签主要负责设置一些内容 -->
+		<!-- meta标签 自动刷新页面，或者自动跳转页面 -->
+		<link rel="icon" href="<%= BASE_URL %>favicon.ico">
+		<meta name="keywords" content="主题" /><!-- 关键词 -->
+		<meta name="description" content="详情" /><!-- 描述信息，会出现在搜索页面 -->
+		<meta name="viewport" content="width=device-width,initial-scale=1.0,shrink-to-fit=no" /><!-- 响应式窗口适配 -->
+		<meta http-equiv="X-UA-Compatible" content="IE=Edge,chrome=1" /><!-- 浏览器兼容性 -->
+		<meta charset="utf-8" /><!-- 设置页面的字符编码 -->
+		<base /><!-- 整体链接状态 -->
+		<title><%= htmlWebpackPlugin.options.title %></title><!-- 设置页面的标题名称 -->
+	</head>
+	<body>
+		<!-- 外部叠层样式表 -->
+		<style>
+			html,
+			body {
+				width: 100%;
+				padding: 0;
+				margin: 0 auto;
+			}
+		</style>
+		<!-- 外部脚本与类库 -->
+		<noscript>很抱歉，没有启用javascript，<%= htmlWebpackPlugin.options.title %>将无法正常工作，请启用它继续。</noscript>
+		<!-- 页面的主体部分 -->
+		<div id="app"></div>
+		<!-- built files will be auto injected -->
+	</body>
+</html>
